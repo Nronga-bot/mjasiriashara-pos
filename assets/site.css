@@ -18,6 +18,13 @@ rgba(20,40,63,.15)}dt{font-weight:700;margin-top:14px}dd{margin:4px 0 0}.lessons
 background:var(--soft);border-radius:12px;padding:12px 16px;font-size:.95rem}code{background:var(--soft);padding:
 1px 5px;border-radius:4px}.site-footer{background:var(--navy);color:#fff;padding:22px 0;font-size:.95rem}
 .site-footer a{color:var(--soft);margin-right:14px;display:inline-block;padding:8px 0}
+.toc ol{columns:2 240px;padding-left:1.4em;margin:8px 0 0}.toc li{margin:2px 0}.step{border-top:1px solid #c9d6de;
+padding-top:4px}h2[id]{scroll-margin-top:12px}h3{font-size:1.05rem;margin:18px 0 6px}figure.guide{margin:16px 0;
+max-width:760px}figure.guide img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #c9d6de;
+background:#fff}figure.guide figcaption{font-size:.9rem;margin-top:4px}ol.do li{margin-bottom:6px}.result{background:
+var(--white);border-left:4px solid var(--mint);padding:10px 14px;border-radius:8px}.warn{background:#fff4e5;
+border-left:4px solid #b26a00;padding:10px 14px;border-radius:8px}
 @media (prefers-color-scheme:dark){body{background:#0e1c2c;color:#e8f1f0}.site-header,.grid li,.card{background:
 #14283F;border-color:#1f3a55}.nav a[aria-current]{color:#fff}a{color:var(--mint)}.meta,.note{color:#b9cbd8}.indep,
-code{background:#1f3a55}.brand .light{display:none}.brand .dark{display:block!important}}
+code{background:#1f3a55}.result{background:#14283F}.warn{background:#3a2a10}
+.brand .light{display:none}.brand .dark{display:block!important}}
