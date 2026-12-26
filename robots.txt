@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nronga-bot.github.io/mjasiriashara-pos/sitemap.xml
